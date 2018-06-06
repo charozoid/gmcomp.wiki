@@ -3,4 +3,4 @@
 
 `BBS:StartMinigame()` --Start the minigame
 
-`BBS:Reset()` -- Reset back to idle mode, deletes timers
+`BBS:ResetTimer()` -- Reset back to idle mode, deletes timers
