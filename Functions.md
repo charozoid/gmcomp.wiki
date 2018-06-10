@@ -1,5 +1,3 @@
-***
-
 	GM:PlayerLoadout(ply)
 	Controls gamemode loadout or uses default loadout
 
