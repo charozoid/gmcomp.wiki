@@ -1,5 +1,7 @@
-`	BBS.ChatAddText(ply, Color(), string, Color(), string, etc)`   
+`	BBS.ChatAddText(ply, Color(), string, Color(), string, etc)` 
+  
         Displays a message in the chat box.
+
         ply is optional, it will send to all players if it is absent.
 
 
