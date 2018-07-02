@@ -1,24 +1,10 @@
-`	GM:PlayerLoadout(ply)`   
-
-
-	Controls gamemode loadout or uses default loadout
-
-
-***
-`	GM:PlayerSpawnProp(ply, model)`   
-
-
-	Only make the player be able to spawn the allowed props
+`	BBS.ChatAddText(ply, Color(), string, Color(), string, etc)`   
+        Displays a message in the chat box.
+        ply is optional, it will send to all players if it is absent.
 
 
 ***
-`	GM:PlayerInitialSpawn(ply)`   
 
-
-	Delays timer creation 
-
-
-***
 `	BBS:RandomTheme`   
 
 
@@ -48,32 +34,6 @@
 	Ex : propidtable = {1, 3, 5, 9, 15}
 
 ***
-`	BBS:AllowProps(table propindex)`   
-
-
-	Adds the prop to the allowedprops table and networks to the client
-
-
-***
-` 	BBS:AddMinigame(string name, int buildtime, table loadout, table phases)`   
-
-
- 	Add a custom Minigame to the game
-
- 	phases = {{["name"] = "", ["time"] = 0}}
- 
-***
-`	BBS:GetMinigame()`   
-
-
-	Returns the current Minigame table
-
-
-***
-`	BBS:GetMinigameTools()`   
-
-
-	Returns the Minigame tools
 
 
 ***
@@ -98,13 +58,7 @@
 
 
 ***
-`	Player:CanTouch(Entity ent)`   
 
-
-	Returns if player is allowed to touch/interact with that entity.
-
-
-***
 `	Entity:SetBBSOwner(Player ply)`   
 
 
@@ -119,13 +73,7 @@
 
 
 ***
-` 	BBS:StartRoundTimer()`   
 
-
- 	Manages the round timer on the clientside
-
- 
-***
 `	BBS:GetPhaseTotalTime()`   
 
 
@@ -151,34 +99,6 @@
 
 
 	Returns the remaining time to the current phase
-
-
-***
-` 	BBS:StartCLTimer()`   
-
-
- 	Broadcast signal to players to start their round timer
-
- 
-***
-`	BBS:SendTimer(ply)`   
-
-
-	Sends the current timer and roundstate to the player
-
-
-***
-`	BBS:SetIdle()`   
-
-
-	Called after the voting ends
-
-
-***
-`	BBS:SetIdle()`   
-
-
-	Called after the voting ends
 
 
 ***
